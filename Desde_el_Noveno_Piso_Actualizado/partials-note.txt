@@ -1,0 +1,3 @@
+La navegación y el pie se repiten intencionalmente en archivos HTML independientes para
+cumplir la modalidad estática del curso. Si se cambia un enlace, debe actualizarse en todas
+las páginas antes de entregar.
