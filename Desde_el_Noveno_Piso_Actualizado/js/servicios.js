@@ -1,1 +1,0 @@
-fetch('data/servicios.json').then(r => { if (!r.ok) throw Error(); return r.json() }).then(items => { document.querySelector('#services-list').innerHTML = items.map(i => `<li><strong>${i.nombre}</strong>: ${i.descripcion}</li>`).join('') }).catch(() => document.querySelector('#services-list').textContent = 'Servicios no disponibles temporalmente.');
